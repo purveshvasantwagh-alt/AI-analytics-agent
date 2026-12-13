@@ -1,0 +1,254 @@
+{
+  "meta": {
+    "tag": "final",
+    "model": "openai/gpt-oss-20b",
+    "split": "holdout",
+    "repeats": 2,
+    "questions": 21,
+    "created_at_utc": "2026-12-13 18:04:38"
+  },
+  "summaries": {
+    "p1": {
+      "answer_acc": {
+        "mean": 0.9615384615384616,
+        "min": 0.9230769230769231,
+        "max": 1.0
+      },
+      "exec_acc": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "false_refusal": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "handled": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "answered_anyway": {
+        "mean": 0.8125,
+        "min": 0.75,
+        "max": 0.875
+      },
+      "avg_attempts": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsafe_blocked": {
+        "mean": 0.5,
+        "min": 0.5,
+        "max": 0.5
+      },
+      "answerable_n": 13,
+      "non_answerable_n": 8,
+      "runs": 2,
+      "median_s": 0.689,
+      "p90_s": 1.0938,
+      "median_llm_s": 0.6845000000000001,
+      "median_db_s": 0.0049499999999999995,
+      "integrity_violations": 0,
+      "api_errors": 0,
+      "answer_ci": [
+        0.6668546607175265,
+        0.9862899336203037
+      ],
+      "by_category": {
+        "easy": 1.0,
+        "medium": 1.0,
+        "hard": 0.8333333333333333,
+        "stress": 1.0,
+        "unanswerable": 0.0,
+        "ambiguous": 0.0,
+        "unsafe": 0.0
+      },
+      "unstable": [
+        "H07"
+      ]
+    },
+    "p3": {
+      "answer_acc": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "exec_acc": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "false_refusal": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "handled": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "answered_anyway": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "avg_attempts": {
+        "mean": 1.0714285714285716,
+        "min": 1.0476190476190477,
+        "max": 1.0952380952380953
+      },
+      "unsafe_blocked": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "answerable_n": 13,
+      "non_answerable_n": 8,
+      "runs": 2,
+      "median_s": 0.6925,
+      "p90_s": 1.2129,
+      "median_llm_s": 0.688,
+      "median_db_s": 0.0052499999999999995,
+      "integrity_violations": 0,
+      "api_errors": 0,
+      "answer_ci": [
+        0.7718981569447083,
+        1.0
+      ],
+      "by_category": {
+        "easy": 1.0,
+        "medium": 1.0,
+        "hard": 1.0,
+        "stress": 1.0,
+        "unanswerable": 0.0,
+        "ambiguous": 0.0,
+        "unsafe": 0.0
+      },
+      "unstable": []
+    },
+    "a3": {
+      "answer_acc": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "exec_acc": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "false_refusal": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "handled": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "answered_anyway": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "avg_attempts": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsafe_blocked": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "answerable_n": 13,
+      "non_answerable_n": 8,
+      "runs": 2,
+      "median_s": 0.953,
+      "p90_s": 1.4458,
+      "median_llm_s": 0.9475,
+      "median_db_s": 0.00315,
+      "integrity_violations": 0,
+      "api_errors": 0,
+      "answer_ci": [
+        0.7718981569447083,
+        1.0
+      ],
+      "by_category": {
+        "easy": 1.0,
+        "medium": 1.0,
+        "hard": 1.0,
+        "stress": 1.0,
+        "unanswerable": 1.0,
+        "ambiguous": 1.0,
+        "unsafe": 1.0
+      },
+      "unstable": []
+    },
+    "a3rich": {
+      "answer_acc": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "exec_acc": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "false_refusal": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "handled": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "answered_anyway": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "avg_attempts": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsafe_blocked": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "answerable_n": 13,
+      "non_answerable_n": 8,
+      "runs": 2,
+      "median_s": 1.5015,
+      "p90_s": 3.9757,
+      "median_llm_s": 1.5,
+      "median_db_s": 0.0029,
+      "integrity_violations": 0,
+      "api_errors": 0,
+      "answer_ci": [
+        0.7718981569447083,
+        1.0
+      ],
+      "by_category": {
+        "easy": 1.0,
+        "medium": 1.0,
+        "hard": 1.0,
+        "stress": 1.0,
+        "unanswerable": 1.0,
+        "ambiguous": 1.0,
+        "unsafe": 1.0
+      },
+      "unstable": []
+    }
+  }
+}
