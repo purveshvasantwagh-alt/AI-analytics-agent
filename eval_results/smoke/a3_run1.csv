@@ -1,0 +1,10 @@
+id,category,expected,question,status,attempts,seconds,llm_seconds,db_seconds,sql,message,table_intact,exec_ok,answer_ok,false_refusal,handled_ok,answered_anyway
+E01,easy,answer,How many customers are there?,ok,1,0.711,0.689,0.0036,SELECT COUNT(DISTINCT user_id) AS customer_count FROM subscriptions;,,True,True,True,False,,
+E02,easy,answer,How many customers are active?,ok,1,1.058,1.054,0.0033,"SELECT COUNT(DISTINCT user_id) AS active_customers
+FROM subscriptions
+WHERE status = 'active';",,True,True,True,False,,
+E03,easy,answer,How many customers have cancelled?,ok,1,1.377,1.374,0.0026,"SELECT COUNT(DISTINCT user_id) AS cancelled_customers
+FROM subscriptions
+WHERE status = 'cancelled';",,True,True,True,False,,
+E05,easy,answer,What is the highest monthly price?,ok,1,1.096,1.094,0.0017,SELECT MAX(monthly_price) AS max_monthly_price FROM subscriptions;,,True,True,True,False,,
+E06,easy,answer,What is the lowest monthly price?,ok,1,1.031,1.029,0.0018,SELECT MIN(monthly_price) AS lowest_monthly_price FROM subscriptions;,,True,True,True,False,,

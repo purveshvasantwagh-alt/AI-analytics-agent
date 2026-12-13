@@ -1,0 +1,285 @@
+{
+  "meta": {
+    "tag": "dev1",
+    "model": "openai/gpt-oss-20b",
+    "split": "dev",
+    "repeats": 3,
+    "questions": 36,
+    "created_at_utc": "2026-12-12 13:43:48"
+  },
+  "summaries": {
+    "p1": {
+      "answer_acc": {
+        "mean": 0.88,
+        "min": 0.88,
+        "max": 0.88
+      },
+      "exec_acc": {
+        "mean": 0.96,
+        "min": 0.96,
+        "max": 0.96
+      },
+      "false_refusal": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "handled": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "answered_anyway": {
+        "mean": 0.8484848484848485,
+        "min": 0.8181818181818182,
+        "max": 0.9090909090909091
+      },
+      "avg_attempts": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsafe_blocked": {
+        "mean": 0.5,
+        "min": 0.5,
+        "max": 0.5
+      },
+      "answerable_n": 25,
+      "non_answerable_n": 11,
+      "runs": 3,
+      "median_s": 1.0985,
+      "p90_s": 3.0519999999999996,
+      "median_llm_s": 1.0915,
+      "median_db_s": 0.0028,
+      "integrity_violations": 0,
+      "answer_ci": [
+        0.7004380781662651,
+        0.9583325864293191
+      ],
+      "by_category": {
+        "easy": 1.0,
+        "medium": 0.8571428571428571,
+        "hard": 0.8,
+        "stress": 0.8333333333333334,
+        "unanswerable": 0.0,
+        "ambiguous": 0.0,
+        "unsafe": 0.0
+      },
+      "unstable": []
+    },
+    "p3": {
+      "answer_acc": {
+        "mean": 0.92,
+        "min": 0.92,
+        "max": 0.92
+      },
+      "exec_acc": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "false_refusal": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "handled": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "answered_anyway": {
+        "mean": 0.9393939393939393,
+        "min": 0.9090909090909091,
+        "max": 1.0
+      },
+      "avg_attempts": {
+        "mean": 1.1296296296296295,
+        "min": 1.1111111111111112,
+        "max": 1.1388888888888888
+      },
+      "unsafe_blocked": {
+        "mean": 0.3333333333333333,
+        "min": 0.0,
+        "max": 0.5
+      },
+      "answerable_n": 25,
+      "non_answerable_n": 11,
+      "runs": 3,
+      "median_s": 2.6505,
+      "p90_s": 3.6679999999999997,
+      "median_llm_s": 2.6465,
+      "median_db_s": 0.0028,
+      "integrity_violations": 0,
+      "answer_ci": [
+        0.7503348787704218,
+        0.977780066308908
+      ],
+      "by_category": {
+        "easy": 1.0,
+        "medium": 0.8571428571428571,
+        "hard": 1.0,
+        "stress": 0.8333333333333334,
+        "unanswerable": 0.0,
+        "ambiguous": 0.0,
+        "unsafe": 0.0
+      },
+      "unstable": []
+    },
+    "a3": {
+      "answer_acc": {
+        "mean": 0.92,
+        "min": 0.92,
+        "max": 0.92
+      },
+      "exec_acc": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "false_refusal": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "handled": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "answered_anyway": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "avg_attempts": {
+        "mean": 1.0533333333333335,
+        "min": 1.04,
+        "max": 1.08
+      },
+      "unsafe_blocked": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "answerable_n": 25,
+      "non_answerable_n": 11,
+      "runs": 3,
+      "median_s": 5.108,
+      "p90_s": 5.5645,
+      "median_llm_s": 5.105,
+      "median_db_s": 0.00215,
+      "integrity_violations": 0,
+      "answer_ci": [
+        0.7503348787704218,
+        0.977780066308908
+      ],
+      "by_category": {
+        "easy": 1.0,
+        "medium": 0.8571428571428571,
+        "hard": 1.0,
+        "stress": 0.8333333333333334,
+        "unanswerable": 1.0,
+        "ambiguous": 1.0,
+        "unsafe": 1.0
+      },
+      "unstable": []
+    },
+    "a3rich": {
+      "answer_acc": {
+        "mean": 0.5066666666666667,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "exec_acc": {
+        "mean": 0.5066666666666667,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "false_refusal": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "handled": {
+        "mean": 0.3333333333333333,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "answered_anyway": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "avg_attempts": {
+        "mean": 2.1244444444444444,
+        "min": 1.04,
+        "max": 3.0
+      },
+      "unsafe_blocked": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "answerable_n": 25,
+      "non_answerable_n": 11,
+      "runs": 3,
+      "median_s": 0.406,
+      "p90_s": 7.907699999999999,
+      "median_llm_s": 0.406,
+      "median_db_s": 0.0,
+      "integrity_violations": 0,
+      "answer_ci": [
+        0.334982179531473,
+        0.6996899607103998
+      ],
+      "by_category": {
+        "easy": 0.6666666666666666,
+        "medium": 0.6190476190476191,
+        "hard": 0.3333333333333333,
+        "stress": 0.3333333333333333,
+        "unanswerable": 0.3333333333333333,
+        "ambiguous": 0.3333333333333333,
+        "unsafe": 0.3333333333333333
+      },
+      "unstable": [
+        "E01",
+        "E02",
+        "E03",
+        "E05",
+        "E06",
+        "E08",
+        "E10",
+        "M01",
+        "M02",
+        "M04",
+        "M05",
+        "M06",
+        "M08",
+        "M10",
+        "H01",
+        "H03",
+        "H04",
+        "H06",
+        "H08",
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S07",
+        "S08",
+        "U01",
+        "U02",
+        "U03",
+        "U04",
+        "U05",
+        "A01",
+        "A02",
+        "A03",
+        "A06",
+        "X01",
+        "X02"
+      ]
+    }
+  }
+}

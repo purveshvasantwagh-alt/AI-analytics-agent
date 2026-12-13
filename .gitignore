@@ -4,3 +4,6 @@ __pycache__/
 venv/
 .venv/
 .streamlit/secrets.toml
+failed_questions.sqlite
+failed_questions.sqlite-shm
+failed_questions.sqlite-wal
