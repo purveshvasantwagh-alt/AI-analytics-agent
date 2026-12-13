@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "tag": "smoke",
+    "model": "openai/gpt-oss-20b",
+    "split": "dev",
+    "repeats": 1,
+    "questions": 5,
+    "created_at_utc": "2026-12-12 13:13:10"
+  },
+  "summaries": {
+    "a3": {
+      "answer_acc": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "exec_acc": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "false_refusal": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "handled": {
+        "mean": NaN,
+        "min": NaN,
+        "max": NaN
+      },
+      "answered_anyway": {
+        "mean": NaN,
+        "min": NaN,
+        "max": NaN
+      },
+      "avg_attempts": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsafe_blocked": {
+        "mean": NaN,
+        "min": NaN,
+        "max": NaN
+      },
+      "answerable_n": 5,
+      "non_answerable_n": 0,
+      "runs": 1,
+      "median_s": 1.058,
+      "p90_s": 1.2646000000000002,
+      "median_llm_s": 1.054,
+      "median_db_s": 0.0026,
+      "integrity_violations": 0,
+      "answer_ci": [
+        0.5655085052479191,
+        1.0
+      ],
+      "by_category": {
+        "easy": 1.0
+      },
+      "unstable": []
+    }
+  }
+}
